@@ -12,4 +12,4 @@ Welcome to the Spotify-Alarm wiki!
 
 * RingtonePlayer must return _START_NOT_STICKY_ to ensure that the alarm is reset at each instance
 
-* Having multiple classes with receiver (even in a separate folder) lead to the receiver class not being read and crashing the app
+* Having multiple classes with receiver (even in a separate folder) led to the receiver class not being read and crashing the app
